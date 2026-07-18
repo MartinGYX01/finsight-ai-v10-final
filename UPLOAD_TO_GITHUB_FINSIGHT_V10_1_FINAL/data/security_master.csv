@@ -1,0 +1,33 @@
+canonical_id,yahoo_symbol,raw_symbol,zh_name,en_name,exchange_zh,exchange_en,mic,country,market,currency,aliases,search_tokens,pinyin,security_type,data_source,updated_at,popularity
+US-AAPL,AAPL,AAPL,苹果公司,Apple Inc.,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,苹果|Apple,apple iphone mac,pgongsi pingguo,pcommon,Yahoo Finance,2026-07-18,100
+US-MSFT,MSFT,MSFT,微软公司,Microsoft Corporation,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,微软|Microsoft,microsoft azure office,weiruan,pcommon,Yahoo Finance,2026-07-18,98
+US-NVDA,NVDA,NVDA,英伟达公司,NVIDIA Corporation,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,英伟达|Nvidia,nvidia ai gpu,yingweida,pcommon,Yahoo Finance,2026-07-18,99
+US-TSLA,TSLA,TSLA,特斯拉公司,Tesla Inc.,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,特斯拉|Tesla,tesla ev,tisila,pcommon,Yahoo Finance,2026-07-18,97
+US-GOOGL,GOOGL,GOOGL,谷歌,Alphabet Inc.,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,谷歌|Google|Alphabet,google search alphabet,guge,pcommon,Yahoo Finance,2026-07-18,95
+US-AMZN,AMZN,AMZN,亚马逊,Amazon.com Inc.,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,亚马逊|Amazon,amazon aws,yamaxun,pcommon,Yahoo Finance,2026-07-18,94
+US-META,META,META,Meta 平台,Meta Platforms Inc.,纳斯达克,Nasdaq,NASDAQ,United States,US,USD,Facebook|脸书|Meta,meta facebook instagram,lianshu,pcommon,Yahoo Finance,2026-07-18,92
+CN-600519,600519.SS,600519,贵州茅台, Kweichow Moutai Co. Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,茅台|贵州茅台酒,白酒 消费,gzmt guizhoumaotai maotai,pcommon,Eastmoney + Yahoo,2026-07-18,100
+CN-601138,601138.SS,601138,工业富联,Foxconn Industrial Internet Co. Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,富士康工业互联网|富联|FII,通信设备 AI服务器 工业互联网,gyfl gongyefulian fushikang,pcommon,Eastmoney + Yahoo,2026-07-18,99
+CN-600036,600036.SS,600036,招商银行,China Merchants Bank Co. Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,招行|CMB,银行 金融,zhaoshangyinhang zhaohang,pcommon,Eastmoney + Yahoo,2026-07-18,98
+CN-601318,601318.SS,601318,中国平安,Ping An Insurance (Group) Company of China Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,平安|Ping An,保险 金融,zhongguopingan pingan,pcommon,Eastmoney + Yahoo,2026-07-18,96
+CN-601398,601398.SS,601398,工商银行,Industrial and Commercial Bank of China Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,工行|ICBC,银行 金融,gongshangyinhang gonghang,pcommon,Eastmoney + Yahoo,2026-07-18,92
+CN-600900,600900.SS,600900,长江电力,China Yangtze Power Co. Ltd.,上海证券交易所,Shanghai Stock Exchange,XSHG,China,China A,CNY,长电|中国长江电力,公用事业 电力,changjiangdianli changdian,pcommon,Eastmoney + Yahoo,2026-07-18,91
+CN-000001,000001.SZ,000001,平安银行,Ping An Bank Co. Ltd.,深圳证券交易所,Shenzhen Stock Exchange,XSHE,China,China A,CNY,深发展|平安银行,银行 金融,pinganyinhang,pcommon,Eastmoney + Yahoo,2026-07-18,96
+CN-000333,000333.SZ,000333,美的集团,Midea Group Co. Ltd.,深圳证券交易所,Shenzhen Stock Exchange,XSHE,China,China A,CNY,美的|Midea,家电 消费,meidaijituan meidi,pcommon,Eastmoney + Yahoo,2026-07-18,94
+CN-000858,000858.SZ,000858,五粮液,Wuliangye Yibin Co. Ltd.,深圳证券交易所,Shenzhen Stock Exchange,XSHE,China,China A,CNY,五粮液,白酒 消费,wuliangye,pcommon,Eastmoney + Yahoo,2026-07-18,95
+CN-002594,002594.SZ,002594,比亚迪,BYD Company Limited,深圳证券交易所,Shenzhen Stock Exchange,XSHE,China,China A,CNY,BYD|比亚迪股份,新能源汽车 电池,biyadi,pcommon,Eastmoney + Yahoo,2026-07-18,99
+CN-300750,300750.SZ,300750,宁德时代,Contemporary Amperex Technology Co. Limited,深圳证券交易所,Shenzhen Stock Exchange,XSHE,China,China A,CNY,CATL|宁德,动力电池 新能源,ningdeshidai,pcommon,Eastmoney + Yahoo,2026-07-18,99
+CN-688981,688981.SS,688981,中芯国际,Semiconductor Manufacturing International Corporation,上海证券交易所科创板,Shanghai STAR Market,XSHG,China,China A,CNY,中芯|SMIC,半导体 芯片,zhongxinguoji,pcommon,Eastmoney + Yahoo,2026-07-18,97
+HK-0700,0700.HK,0700,腾讯控股,Tencent Holdings Limited,香港交易所,Hong Kong Stock Exchange,XHKG,Hong Kong,Hong Kong,HKD,腾讯|Tencent,互联网 游戏 社交,tengxun tengxunkonggu,pcommon,Yahoo Finance,2026-07-18,100
+HK-1810,1810.HK,1810,小米集团,Xiaomi Corporation,香港交易所,Hong Kong Stock Exchange,XHKG,Hong Kong,Hong Kong,HKD,小米|Xiaomi,手机 物联网 汽车,xiaomi,pcommon,Yahoo Finance,2026-07-18,98
+HK-9988,9988.HK,9988,阿里巴巴集团,Alibaba Group Holding Limited,香港交易所,Hong Kong Stock Exchange,XHKG,Hong Kong,Hong Kong,HKD,阿里|Alibaba,电商 云计算,alibaba ali,pcommon,Yahoo Finance,2026-07-18,99
+HK-3690,3690.HK,3690,美团,Meituan,香港交易所,Hong Kong Stock Exchange,XHKG,Hong Kong,Hong Kong,HKD,美团点评|Meituan,本地生活 外卖,meituan,pcommon,Yahoo Finance,2026-07-18,96
+HK-1211,1211.HK,1211,比亚迪股份,BYD Company Limited,香港交易所,Hong Kong Stock Exchange,XHKG,Hong Kong,Hong Kong,HKD,BYD|比亚迪,新能源汽车 电池,biyadi,pcommon,Yahoo Finance,2026-07-18,97
+MY-1155,1155.KL,1155,马来亚银行,Malayan Banking Berhad,马来西亚交易所,Bursa Malaysia,XKLS,Malaysia,Malaysia,MYR,Maybank|马银行,bank banking finance,maybank malaiyayinhang,pcommon,Yahoo Finance,2026-07-18,100
+MY-1023,1023.KL,1023,联昌国际银行,CIMB Group Holdings Berhad,马来西亚交易所,Bursa Malaysia,XKLS,Malaysia,Malaysia,MYR,CIMB|联昌,bank banking finance,cimb lianchang,pcommon,Yahoo Finance,2026-07-18,97
+MY-1295,1295.KL,1295,大众银行,Public Bank Berhad,马来西亚交易所,Bursa Malaysia,XKLS,Malaysia,Malaysia,MYR,Public Bank|PBB,bank banking finance,dazhongyinhang,pcommon,Yahoo Finance,2026-07-18,96
+MY-5347,5347.KL,5347,国家能源,Tenaga Nasional Berhad,马来西亚交易所,Bursa Malaysia,XKLS,Malaysia,Malaysia,MYR,Tenaga|TNB,utility power electricity,guojianengyuan tenaga,pcommon,Yahoo Finance,2026-07-18,94
+SG-D05,D05.SI,D05,星展集团,DBS Group Holdings Ltd,新加坡交易所,Singapore Exchange,XSES,Singapore,Singapore,SGD,DBS|星展银行,bank banking finance,xingzhan,pcommon,Yahoo Finance,2026-07-18,100
+SG-O39,O39.SI,O39,华侨银行,Oversea-Chinese Banking Corporation Limited,新加坡交易所,Singapore Exchange,XSES,Singapore,Singapore,SGD,OCBC|华侨永亨,bank banking finance,huaqiao,pcommon,Yahoo Finance,2026-07-18,98
+SG-U11,U11.SI,U11,大华银行,United Overseas Bank Limited,新加坡交易所,Singapore Exchange,XSES,Singapore,Singapore,SGD,UOB|大华,bank banking finance,dahua,pcommon,Yahoo Finance,2026-07-18,97
+SG-Z74,Z74.SI,Z74,新加坡电信,Singapore Telecommunications Limited,新加坡交易所,Singapore Exchange,XSES,Singapore,Singapore,SGD,Singtel|新电信,telecom communications,xinjiapodianxin singtel,pcommon,Yahoo Finance,2026-07-18,94

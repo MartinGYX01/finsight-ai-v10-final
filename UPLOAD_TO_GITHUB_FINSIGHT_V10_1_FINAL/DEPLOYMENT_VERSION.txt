@@ -1,0 +1,7 @@
+FinSight AI V10.1 Cloud Safe Final
+Build: 2026-07-18-cloud-safe
+Python: 3.12
+Native Yahoo client: disabled
+yfinance: not used
+curl_cffi: not used
+Startup network requests: disabled by default
